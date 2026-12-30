@@ -19,5 +19,5 @@ void loop() {
   //   digitalWrite(LED_Pin,LOW);
   // }
   Serial.println(!value);
-  delay(100);
+  delay(1000);
 }
